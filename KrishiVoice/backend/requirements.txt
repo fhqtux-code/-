@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+httpx
+python-dotenv
+python-multipart
+websockets>=14
+reportlab>=4.4
+uharfbuzz
